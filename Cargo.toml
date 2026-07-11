@@ -13,5 +13,17 @@ edition = "2024"
 publish = false
 
 [workspace.dependencies]
+# Keep platform features explicit so desktop builds do not require libudev through
+# Bevy's optional gamepad backend. Input backends can be added per target later.
+bevy = { version = "0.19.0", default-features = false, features = [
+    "2d_bevy_render",
+    "bevy_winit",
+    "default_app",
+    "multi_threaded",
+    "std",
+    "wayland",
+    "x11",
+] }
 core = { path = "core" }
 protocol = { path = "protocol" }
+tracing = "0.1.44"

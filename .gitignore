@@ -18,3 +18,5 @@ rustc-ice-*.txt
 
 .idea/
 .vscode/
+
+assets/
