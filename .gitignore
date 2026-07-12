@@ -19,4 +19,8 @@ rustc-ice-*.txt
 .idea/
 .vscode/
 
-assets/
+# Asset work folders stay local; runtime-ready assets are versioned
+assets/*
+!assets/.asset-root
+!assets/menu/
+!assets/menu/**

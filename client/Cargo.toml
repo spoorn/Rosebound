@@ -6,5 +6,5 @@ publish.workspace = true
 
 [dependencies]
 bevy.workspace = true
-core.workspace = true
+rose-core.workspace = true
 tracing.workspace = true

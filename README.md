@@ -10,12 +10,12 @@ The previous prototype has been removed. A minimal Cargo workspace now establish
 
 The Cargo workspace contains:
 
-- `core`: platform-independent gameplay rules and simulation.
+- `rose-core`: platform-independent gameplay rules and simulation.
 - `client`: the Bevy application, rendering, audio, UI, and platform input adapters.
 - `protocol`: transport-independent wire messages and network-facing identifiers, added when needed.
 - `server`: a future headless authoritative multiplayer server.
 
-Single-player must run locally through `client` and `core` without starting a server. Multiplayer should later reuse the same gameplay rules and command model rather than replacing the single-player implementation.
+Single-player must run locally through `client` and `rose-core` without starting a server. Multiplayer should later reuse the same gameplay rules and command model rather than replacing the single-player implementation.
 
 ## Platforms
 

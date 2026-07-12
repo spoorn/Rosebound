@@ -2,7 +2,7 @@
 resolver = "3"
 members = [
     "client",
-    "core",
+    "rose-core",
     "protocol",
     "server",
 ]
@@ -24,6 +24,6 @@ bevy = { version = "0.19.0", default-features = false, features = [
     "wayland",
     "x11",
 ] }
-core = { path = "core" }
+rose-core = { path = "rose-core" }
 protocol = { path = "protocol" }
 tracing = "0.1.44"
